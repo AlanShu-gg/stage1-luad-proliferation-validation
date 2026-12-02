@@ -1,0 +1,107 @@
+[
+  {
+    "path": "work/luad_study/data/GPL570_full.txt",
+    "bytes": 85646369,
+    "sha256": "4bd2256fae7fe004b609b700612c631a7353b3d8a3ec84c7b5ca6714e71e5f72",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL570&targ=self&form=text&view=full",
+    "rebuild": ""
+  },
+  {
+    "path": "work/luad_study/data/GSE31210_series_matrix.txt.gz",
+    "bytes": 59914213,
+    "sha256": "6d74024711fcb64ce6a6db3565682045e140b60ecdc8c214302e25b8f92847fb",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE31nnn/GSE31210/matrix/GSE31210_series_matrix.txt.gz",
+    "rebuild": ""
+  },
+  {
+    "path": "work/luad_study/data/GSE50081_eligible_probe_matrix.pkl",
+    "bytes": 40943441,
+    "sha256": "ef43054c60a0252d11af269324b55a13b06b26b3019b89e2924f756e7eae4297",
+    "url": "",
+    "rebuild": "stage2/supplement_qc.py"
+  },
+  {
+    "path": "work/luad_study/data/GSE72094_series_matrix.txt.gz",
+    "bytes": 105955906,
+    "sha256": "eef6a9704418b745f006f88131a3c041da3dc57d14709fa76812d8cd42b91591",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE72nnn/GSE72094/matrix/GSE72094_series_matrix.txt.gz",
+    "rebuild": ""
+  },
+  {
+    "path": "work/luad_study/data/TCGA_LUAD_HiSeqV2.gz",
+    "bytes": 30884695,
+    "sha256": "5432e5a67fc4c4fd6ca22f76f18494756f0e8409a8969df3157935f39947aa00",
+    "url": "https://tcga.xenahubs.net/download/TCGA.LUAD.sampleMap/HiSeqV2.gz",
+    "rebuild": ""
+  },
+  {
+    "path": "work/luad_study/stage5b/GSE31210_gene_median.pkl",
+    "bytes": 28270731,
+    "sha256": "04317868e7782f8a3adb2e6f05ae8eda8aa52611b08cd89a361513e4b8b0fa34",
+    "url": "",
+    "rebuild": "stage5b/prepare.py then stage5b/build_scores.py"
+  },
+  {
+    "path": "work/luad_study/stage5b/GSE37745_meta.txt",
+    "bytes": 254671253,
+    "sha256": "a0c7dec36441f494dd5b50c48cbac86101101601aa72837f21687fe7c4ad968d",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE37745&targ=gsm&form=text&view=full",
+    "rebuild": ""
+  },
+  {
+    "path": "work/luad_study/stage5b/GSE37745_probe.pkl",
+    "bytes": 31320347,
+    "sha256": "db3dac2eab802936743d0b3670bbf4631207baebac672ff5a6f3afab7589c675",
+    "url": "",
+    "rebuild": "stage5b/prepare.py then stage5b/build_scores.py"
+  },
+  {
+    "path": "work/luad_study/stage5b/GSE72094_gene_median.pkl",
+    "bytes": 44267825,
+    "sha256": "44a7e36c386a948b2ac3ad4913f623e1d47f6b9adeca5ed95c180e92481e3824",
+    "url": "",
+    "rebuild": "stage5b/prepare.py then stage5b/build_scores.py"
+  },
+  {
+    "path": "work/luad_study/stage5b/GSE72094_probe.pkl",
+    "bytes": 122062991,
+    "sha256": "8834d0c80d4c134c53939228d9b2e90bc4150d44162334de45b55935f6e648c6",
+    "url": "",
+    "rebuild": "stage5b/prepare.py then stage5b/build_scores.py"
+  },
+  {
+    "path": "work/luad_study/stage5b/TCGA-LUAD_gene_median.pkl",
+    "bytes": 42394376,
+    "sha256": "9281dac913232c0620512ad67273f7a0aca284d3611af3004d90566e6bf68cd6",
+    "url": "",
+    "rebuild": "stage5b/prepare.py then stage5b/build_scores.py"
+  },
+  {
+    "path": "work/luad_study/stage8/sc_counts.gz",
+    "bytes": 408736818,
+    "sha256": "b44a9c6635d0b59ec66b5eb6b40b40e7292c3a75aaf8afc4f933eb0550a26372",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131907/suppl/GSE131907_Lung_Cancer_raw_UMI_matrix.txt.gz",
+    "rebuild": ""
+  },
+  {
+    "path": "work/luad_study/stage5b/GSE50081_gene_median.pkl",
+    "bytes": 16143183,
+    "sha256": "889bfab706c85b6a1007899413704180a046deb834aca0f7a2abdc73c2868ca1",
+    "url": "",
+    "rebuild": "stage5b/prepare.py then stage5b/build_scores.py"
+  },
+  {
+    "path": "work/luad_study/stage5b/GSE37745_gene_median.pkl",
+    "bytes": 12331609,
+    "sha256": "8b5117090051c265f774537c7d3a77022f107b24adf0c328830fbb5a0c3c047f",
+    "url": "",
+    "rebuild": "stage5b/prepare.py then stage5b/build_scores.py"
+  },
+  {
+    "path": "work/luad_study/data/GPL15048_full.txt",
+    "bytes": 3108973,
+    "sha256": "476285bdf27ae2b35801945e39b9107e9542970bdb3dccfc7b5689a9c8999868",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL15048&targ=self&form=text&view=full",
+    "rebuild": ""
+  }
+]

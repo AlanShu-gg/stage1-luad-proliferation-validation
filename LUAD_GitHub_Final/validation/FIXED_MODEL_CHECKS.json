@@ -1,0 +1,132 @@
+{
+  "checks": [
+    {
+      "model": "M0",
+      "max_coefficient_abs_error": 5.551115123125783e-17
+    },
+    {
+      "model": "M1",
+      "max_coefficient_abs_error": 1.6653345369377348e-16
+    },
+    {
+      "model": "M2",
+      "max_coefficient_abs_error": 8.326672684688674e-17
+    },
+    {
+      "cohort": "GSE31210",
+      "model": "M0",
+      "C_abs_error": 5.551115123125783e-17
+    },
+    {
+      "cohort": "GSE50081",
+      "model": "M0",
+      "C_abs_error": 0.0
+    },
+    {
+      "cohort": "GSE31210",
+      "model": "M1",
+      "C_abs_error": 0.0
+    },
+    {
+      "cohort": "GSE50081",
+      "model": "M1",
+      "C_abs_error": 0.0
+    },
+    {
+      "cohort": "GSE31210",
+      "model": "M2",
+      "C_abs_error": 0.0
+    },
+    {
+      "cohort": "GSE50081",
+      "model": "M2",
+      "C_abs_error": 0.0
+    },
+    {
+      "cohort": "pair_weighted",
+      "model": "M0",
+      "C_abs_error": 0.0
+    },
+    {
+      "cohort": "pair_weighted",
+      "model": "M1",
+      "C_abs_error": 0.0
+    },
+    {
+      "cohort": "pair_weighted",
+      "model": "M2",
+      "C_abs_error": 0.0
+    },
+    {
+      "version": "original16320",
+      "model": "B_CCP30rank",
+      "max_coefficient_abs_error": 5.551115123125783e-17
+    },
+    {
+      "version": "original16320",
+      "model": "B_CCP31mean",
+      "max_coefficient_abs_error": 5.551115123125783e-17
+    },
+    {
+      "version": "original16320",
+      "model": "J_CCP30rank_E2F",
+      "max_coefficient_abs_error": 5.551115123125783e-17
+    },
+    {
+      "version": "original16320",
+      "model": "J_CCP31mean_E2F",
+      "max_coefficient_abs_error": 5.551115123125783e-17
+    },
+    {
+      "version": "original16320",
+      "model": "M0",
+      "max_coefficient_abs_error": 5.551115123125783e-17
+    },
+    {
+      "version": "original16320",
+      "model": "M1_E2F",
+      "max_coefficient_abs_error": 5.551115123125783e-17
+    },
+    {
+      "version": "original16320",
+      "model": "M2_E2F_CYT",
+      "max_coefficient_abs_error": 8.326672684688674e-17
+    },
+    {
+      "version": "bridge16065",
+      "model": "B_CCP30rank",
+      "max_coefficient_abs_error": 9.020562075079397e-17
+    },
+    {
+      "version": "bridge16065",
+      "model": "B_CCP31mean",
+      "max_coefficient_abs_error": 5.551115123125783e-17
+    },
+    {
+      "version": "bridge16065",
+      "model": "J_CCP30rank_E2F",
+      "max_coefficient_abs_error": 5.551115123125783e-17
+    },
+    {
+      "version": "bridge16065",
+      "model": "J_CCP31mean_E2F",
+      "max_coefficient_abs_error": 6.938893903907228e-17
+    },
+    {
+      "version": "bridge16065",
+      "model": "M0",
+      "max_coefficient_abs_error": 5.551115123125783e-17
+    },
+    {
+      "version": "bridge16065",
+      "model": "M1_E2F",
+      "max_coefficient_abs_error": 5.551115123125783e-17
+    },
+    {
+      "version": "bridge16065",
+      "model": "M2_E2F_CYT",
+      "max_coefficient_abs_error": 8.326672684688674e-17
+    }
+  ],
+  "full_bootstrap_rerun": false
+}

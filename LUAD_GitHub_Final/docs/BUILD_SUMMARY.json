@@ -1,0 +1,13 @@
+{
+  "original_files": 485,
+  "original_bytes": 1155937076,
+  "retained_scripts": 33,
+  "archived_input_paths": 16,
+  "archived_reference_paths": 173,
+  "unique_input_objects": 16,
+  "unique_reference_objects": 131,
+  "full_bootstrap_verification_completed": false,
+  "privacy_scan": "No private keys or high-confidence access tokens found. No controlled sequencing reads included. Public deidentified study/sample IDs are preserved.",
+  "raw_data_externalized": true,
+  "original_source_unchanged": true
+}

@@ -1,0 +1,20 @@
+{
+  "fixed_model_validation_passed": true,
+  "iecv_point_validation_passed": true,
+  "iecv_source_model_comparisons": 63,
+  "max_iecv_C_abs_error": 0.0,
+  "five_source_pair_weighted_C": {
+    "B_CCP30rank": 0.5876918834451695,
+    "B_CCP31mean": 0.5876459233385422,
+    "J_CCP30rank_E2F": 0.5868186414192481,
+    "J_CCP31mean_E2F": 0.5906792903759537,
+    "M0": 0.5255767993381745,
+    "M1_E2F": 0.5764776174280725,
+    "M2_E2F_CYT": 0.5809817078775623
+  },
+  "bootstrap_validation": "Full 200-replicate IECV verification started but stopped to prioritize rapid delivery; point-estimate validation completed. Existing interval results are preserved unchanged.",
+  "raw_expression_reprocessing_tested": false,
+  "single_cell_full_count_pass_tested": false,
+  "fresh_environment_install_tested": false,
+  "figures_generated": 10
+}
